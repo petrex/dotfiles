@@ -148,7 +148,6 @@ cask "google-chrome"
 cask "google-drive"
 # cask "grammarly-desktop"        # disabled
 # cask "hazel"                    # disabled
-cask "istat-menus"
 cask "iterm2"
 cask "keka"
 # cask "kitty"                    # not needed — using ghostty
@@ -167,6 +166,7 @@ cask "onyx"
 # cask "todoist-app"              # disabled
 # cask "viber"                    # disabled
 # cask "whatsapp"                 # disabled
+cask "stats"
 cask "tailscale-app"
 cask "visual-studio-code"
 cask "zoom"
