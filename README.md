@@ -174,7 +174,7 @@ headless box with `--skip-gui`.
 | `claude-code@latest` | official install script | official install script |
 | `codex` | `npm i -g @openai/codex` | `npm i -g @openai/codex` |
 | fonts | apt + Nerd Fonts releases | `ttf-*` / `otf-*` (extra) |
-| `istat-menus`, `iterm2`, `onyx` | — macOS-only; `btop` and `ghostty` cover the first two | |
+| `stats`, `iterm2`, `onyx` | macOS-only. Use `btop` for system monitoring and `ghostty` as a terminal on Linux. | |
 
 Shell configs include cross-platform guards. `bootstrap.sh` detects the OS and package manager automatically.
 
