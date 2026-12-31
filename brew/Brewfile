@@ -19,7 +19,7 @@ brew "awscli"
 brew "bash"
 brew "bash-completion"
 brew "bat"
-# brew "bats-core"                # disabled — bash test framework
+brew "bats-core"
 brew "btop"
 brew "bun"
 # brew "cloc"                     # disabled — line counter
@@ -30,6 +30,7 @@ brew "diff-so-fancy"
 # brew "docutils"                 # disabled — Python reST utilities
 # brew "dos2unix"                 # disabled — line ending converter
 brew "eza"
+brew "fclones"
 brew "fd"
 # brew "ffmpegthumbnailer"        # not needed — video thumbnails
 brew "gcc"
@@ -128,6 +129,7 @@ brew "uv"
 # cask "cleanmymac"               # disabled
 cask "claude-code@latest"
 cask "codex"
+cask "etcher"
 # cask "firefox"                  # disabled
 cask "font-cascadia-code"
 cask "font-cascadia-code-nf"
@@ -155,10 +157,11 @@ cask "keka"
 cask "moonlight"
 # cask "ngrok"                    # disabled
 # cask "notion"                   # disabled
-# cask "obsidian"                 # disabled
+cask "obsidian"
 cask "onyx"
 # cask "postico"                  # not needed — PostgreSQL GUI
 # cask "qxmledit"                 # not needed — XML editor
+cask "rex-app"
 # cask "screenflick"              # not needed — screen recording
 # cask "signal"                   # disabled
 # cask "tableplus"                # disabled
@@ -169,6 +172,8 @@ cask "onyx"
 cask "stats"
 cask "tailscale-app"
 cask "visual-studio-code"
+cask "vlc"
+cask "windows-app"
 cask "zoom"
 
 # mas "1Password for Safari", id: 1569813296  # disabled
